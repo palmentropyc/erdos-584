@@ -1,0 +1,16 @@
+1. 3x3: definition and criterion agree on all graphs with at least 2 edges; 25 strong graphs
+1. 3x4: definition and criterion agree on all graphs with at least 2 edges; 110 strong graphs
+1. 4x4: definition and criterion agree on all graphs with at least 2 edges; 941 strong graphs
+2. q=5 t=3: 75 edges, no common neighbours inside a fibre
+2. q=6 t=4: 144 edges, no common neighbours inside a fibre
+2. q=8 t=5: 320 edges, no common neighbours inside a fibre
+3. s=1.05: Claim holds on the grid at log t = 20 and at 1.1, 1.5, 2, 4, 10 times this value (D=26); smaller values with k_0 < K tested: 0
+3. s=1.25: Claim holds on the grid at log t = 20 and at 1.1, 1.5, 2, 4, 10 times this value (D=36); smaller values with k_0 < K tested: 0
+3. s=1.5: Claim holds on the grid at log t = 20 and at 1.1, 1.5, 2, 4, 10 times this value (D=56); smaller values with k_0 < K tested: 0
+3. s=1.75: Claim holds on the grid at log t = 31 and at 1.1, 1.5, 2, 4, 10 times this value (D=120); smaller values with k_0 < K tested: 0
+3. s=1.9: Claim holds on the grid at log t = 76 and at 1.1, 1.5, 2, 4, 10 times this value (D=312); smaller values with k_0 < K tested: 0
+3. control: with D=1 the Claim fails, as it must
+4. n=60 edges=564: largest number of common neighbours 17 >= 2.95
+4. n=120 edges=1435: largest number of common neighbours 14 >= 2.38
+4. n=200 edges=3098: largest number of common neighbours 17 >= 2.40
+ALL TESTS PASSED
